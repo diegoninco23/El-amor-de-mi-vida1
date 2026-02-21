@@ -1,0 +1,149 @@
+/* RESET BÁSICO */
+*{
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body{
+    font-family: 'Georgia', serif;
+    background: linear-gradient(to bottom, #ffe6f0, #fff0f5);
+    color: #4b2e2e;
+}
+
+/* HEADER */
+.header{
+    background-color: #ffccd5;
+    text-align: center;
+    padding: 30px;
+}
+
+.menu ul{
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    gap: 40px;
+    padding: 15px;
+}
+
+.menu li{
+    font-size: 18px;
+    font-weight: bold;
+    color: #b30059;
+}
+
+.Titulo1{
+    font-size: 40px;
+    color: #99004d;
+    padding-top: 20px;
+}
+
+/* MAIN */
+main{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+    gap: 30px;
+}
+
+main h2{
+    font-size: 28px;
+    color: #cc0066;
+}
+
+main img{
+    width: 300px;
+    border-radius: 20px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.2);
+}
+
+main p{
+    max-width: 600px;
+    text-align: center;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+/* ASIDE (Tus cualidades) */
+aside{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff5f8;
+    padding: 40px;
+    gap: 20px;
+}
+
+aside h1{
+    color: #cc0066;
+}
+
+aside p{
+    font-size: 20px;
+    font-weight: bold;
+}
+
+aside img{
+    width: 250px;
+    border-radius: 20px;
+    box-shadow: 0px 6px 15px rgba(0,0,0,0.15);
+}
+
+/* FOOTER */
+footer{
+    background-color: #ffccd5;
+    text-align: center;
+    padding: 40px;
+}
+
+footer h1{
+    color: #99004d;
+    padding-bottom: 20px;
+}
+
+footer img{
+    width: 200px;
+    border-radius: 15px;
+    box-shadow: 0px 5px 15px rgba(0,0,0,0.2);
+}
+
+footer p{
+    padding-top: 30px;
+    font-size: 18px;
+    font-style: italic;
+}
+.historia{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #fff5f8;
+    padding: 40px;
+    gap: 20px;
+}
+
+.historia h2{
+    color: #cc0066;
+    font-size: 28px;
+}
+
+.historia p{
+    max-width: 600px;
+    text-align: center;
+    line-height: 1.6;
+    font-size: 18px;
+}
+
+.historia audio{
+    border-radius: 20px;
+}
+.reproductor{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, #ffe6f0, #ffccd5);
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0px 8px 20px rgba(0,0,0,0.15);
+    gap: 10px;
+}
